@@ -221,3 +221,9 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+output/
+assets/
+*.mp3
+*.mp4
+*.srt
